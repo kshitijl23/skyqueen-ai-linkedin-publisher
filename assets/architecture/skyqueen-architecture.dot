@@ -1,0 +1,29 @@
+
+digraph G {
+  graph [rankdir=LR, bgcolor="white", pad="0.35", nodesep="0.45", ranksep="0.65", fontname="Arial"];
+  node [shape=box, style="rounded,filled", fillcolor="#F7F7FB", color="#5A5A7A", fontname="Arial", fontsize=11, margin="0.16,0.10"];
+  edge [color="#5A5A7A", penwidth=1.4, arrowsize=0.75, fontname="Arial", fontsize=9];
+
+  user [label="User"];
+  frontend [label="Google AI Studio\nFrontend"];
+  gen [label="n8n Generation\nWebhook"];
+  agent [label="AI Agent"];
+  model [label="OpenRouter\nChat Model"];
+  respond [label="Respond to\nWebhook"];
+  review [label="Editable Human\nReview"];
+  publish [label="n8n Publishing\nWebhook"];
+  mock [label="Mock Publisher\nPublic Demo"];
+  confirm [label="Success\nConfirmation"];
+  linkedin [label="LinkedIn OAuth\nPrivate Runtime", style="rounded,dashed,filled", fillcolor="#FFFFFF"];
+
+  user -> frontend;
+  frontend -> gen [label="POST JSON"];
+  gen -> agent;
+  agent -> model;
+  model -> respond;
+  respond -> review;
+  review -> publish [label="Explicit approval"];
+  publish -> mock;
+  mock -> confirm;
+  publish -> linkedin [style=dashed, label="Private only"];
+}

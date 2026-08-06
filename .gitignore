@@ -1,0 +1,35 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+
+# JavaScript and frontend output
+node_modules/
+dist/
+build/
+.next/
+coverage/
+*.log
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local exports and private evidence
+private/
+private-export/
+raw-export/
+unsanitized/
+*.private.json
+*.secret.json
+
+# Temporary files
+*.tmp
+*.bak
+~$*

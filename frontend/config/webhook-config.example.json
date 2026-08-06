@@ -1,0 +1,4 @@
+{
+  "generationWebhookUrl": "https://n8n-dev.example.com/webhook/skyqueen-linkedin-generate",
+  "publishingWebhookUrl": "https://n8n-dev.example.com/webhook/skyqueen-linkedin-publish"
+}
